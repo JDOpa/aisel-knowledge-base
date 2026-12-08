@@ -1,0 +1,63 @@
+[project]
+site_name = "AISEL Knowledge Base"
+site_description = "Manual abierto de ingeniería de sistemas de inteligencia artificial aplicada."
+site_url = "https://jdopa.github.io/aisel-knowledge-base/"
+repo_url = "https://github.com/JDOpa/aisel-knowledge-base"
+repo_name = "JDOpa/aisel-knowledge-base"
+
+nav = [
+  { "Inicio" = "index.md" },
+  { "Itinerario formativo" = "itinerario.md" },
+  { "Áreas de conocimiento" = [
+    { "Pensamiento sistémico" = "areas/pensamiento-sistemico/index.md" },
+    { "Fundamentos de programación y arquitectura" = "areas/programacion-y-arquitectura/index.md" },
+    { "Ingeniería de procesos y automatizaciones" = "areas/procesos-y-automatizaciones/index.md" },
+    { "Ingeniería de contexto" = "areas/ingenieria-de-contexto/index.md" },
+    { "Ingeniería de skills" = "areas/ingenieria-de-skills/index.md" },
+    { "Ingeniería de agentes" = "areas/ingenieria-de-agentes/index.md" },
+    { "Harness Engineering" = "areas/harness-engineering/index.md" },
+    { "Evaluación y auditoría" = "areas/evaluacion-y-auditoria/index.md" },
+    { "Seguridad, infraestructura y costes" = "areas/seguridad-infraestructura-y-costes/index.md" },
+  ] },
+  { "Recursos transversales" = [
+    { "Glosario técnico" = "glosario.md" },
+    { "Patrones de diseño" = "patrones.md" },
+    { "Laboratorios prácticos" = "laboratorios.md" },
+    { "Errores y antipatrones" = "antipatrones.md" },
+    { "Plantillas reutilizables" = "plantillas.md" },
+    { "Biblioteca técnica" = "biblioteca.md" },
+  ] },
+]
+
+[project.theme]
+language = "es"
+font = false
+features = [
+  "content.code.copy",
+  "navigation.footer",
+  "navigation.top",
+  "search.highlight",
+  "toc.follow",
+]
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme)"
+toggle.icon = "lucide/sun-moon"
+toggle.name = "Cambiar al modo claro"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: light)"
+scheme = "default"
+toggle.icon = "lucide/sun"
+toggle.name = "Cambiar al modo oscuro"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: dark)"
+scheme = "slate"
+toggle.icon = "lucide/moon"
+toggle.name = "Usar la preferencia del sistema"
+
+[project.markdown_extensions]
+toc.permalink = true
+pymdownx.highlight.pygments_lang_class = true
+pymdownx.superfences = {}
