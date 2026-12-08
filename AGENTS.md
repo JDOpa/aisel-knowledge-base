@@ -19,3 +19,10 @@
 - Conserva el identificador de cada lección al revisarla. Actualiza su versión y fecha de revisión, y registra cambios relevantes del manual en `CHANGELOG.md`.
 - Mantén las dependencias fijadas en `requirements.txt`. Al cambiar una versión, valida la compilación con un entorno limpio.
 - Tras publicar, comprueba el resultado de GitHub Actions y la respuesta HTTP del sitio. Registra un despliegue como verificado solo cuando ambas comprobaciones aporten evidencia.
+
+## Diseño didáctico
+
+- Aplica `docs/metodo-de-aprendizaje.md`: objetivo observable, recuperación activa, ejemplo razonado y transferencia.
+- Mantén los recursos visuales en `docs/assets/`, estilos en `docs/stylesheets/` y JavaScript local en `docs/javascripts/`. No agregues dependencias, APIs ni seguimiento de usuarios sin justificación y aprobación.
+- Distingue los casos recuperados de los ejemplos nuevos. Nunca rellenes lagunas de una fuente de forma silenciosa.
+- Comprueba funcionamiento por teclado, móvil, ambos temas, y entradas límite de simuladores.

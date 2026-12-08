@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 410" role="img" aria-labelledby="title desc">
+<title id="title">Flujo de un sistema de noticias</title><desc id="desc">Entrada, filtrado, validación documental, publicación y auditoría; los descartes de los filtros se conservan para su revisión.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#475569"/></marker></defs>
+<rect x="1" y="1" width="638" height="408" rx="16" fill="#f8fafc" stroke="#94a3b8"/>
+<g font-family="system-ui,sans-serif" font-size="19" text-anchor="middle" fill="#0f172a">
+<g fill="#dbeafe" stroke="#2563eb"><rect x="36" y="23" width="300" height="48" rx="8"/><rect x="36" y="105" width="300" height="48" rx="8"/><rect x="36" y="187" width="300" height="48" rx="8"/></g>
+<rect x="36" y="269" width="300" height="48" rx="8" fill="#ccfbf1" stroke="#0d9488"/><rect x="36" y="351" width="300" height="40" rx="8" fill="#e2e8f0" stroke="#475569"/>
+<rect x="407" y="145" width="202" height="72" rx="8" fill="#fef3c7" stroke="#b45309"/>
+<text x="186" y="54">Entrada de noticias</text><text x="186" y="136">Filtrado</text><text x="186" y="218">Validación documental</text><text x="186" y="300">Publicación</text><text x="186" y="377">Auditoría de salida</text><text x="508" y="174">Registro de</text><text x="508" y="196">descartes</text>
+</g><g stroke="#475569" stroke-width="2" fill="none" marker-end="url(#arrow)"><path d="M186 71V104"/><path d="M186 153V186"/><path d="M186 235V268"/><path d="M186 317V350"/><path d="M336 129H369V165H406"/><path d="M336 211H369V195H406"/></g></svg>

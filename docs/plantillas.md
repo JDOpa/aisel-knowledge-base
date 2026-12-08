@@ -17,6 +17,10 @@ Copia el bloque Markdown en un archivo del área correspondiente. Asigna un iden
 
 <Acción que la persona podrá realizar y condiciones en que podrá demostrarla.>
 
+## Conocimientos previos
+
+<Requisitos y comprobación breve de conocimientos de entrada.>
+
 ## Concepto fundamental
 
 <Definición, alcance y supuestos.>
@@ -24,6 +28,10 @@ Copia el bloque Markdown en un archivo del área correspondiente. Asigna un iden
 ## Modelo mental
 
 <Representación que ayude a razonar sobre el concepto y sus límites.>
+
+## Desarrollo técnico
+
+<Mecanismos, relaciones, límites y supuestos.>
 
 ## Principios operativos
 
@@ -37,9 +45,17 @@ Copia el bloque Markdown en un archivo del área correspondiente. Asigna un iden
 
 <Síntoma observable, causa y corrección.>
 
+## Recursos visuales
+
+<Diagrama, síntesis o evidencia con descripción y finalidad. Omitir si no aporta comprensión.>
+
 ## Ejercicio
 
 <Tarea, condiciones iniciales y entregable esperado.>
+
+## Autoevaluación
+
+<Preguntas de recuperación activa y soluciones desplegables.>
 
 ## Prueba observable de comprensión
 
@@ -48,6 +64,10 @@ Copia el bloque Markdown en un archivo del área correspondiente. Asigna un iden
 ## Aplicabilidad a otros proyectos
 
 <Contextos de transferencia, adaptaciones y límites.>
+
+## Ficha de referencia
+
+<Resumen operativo breve para consultas futuras.>
 
 ## Conceptos relacionados
 
@@ -64,3 +84,5 @@ y afirmación que respalda.>
 - **Consolidado.** Conocimiento respaldado por referencias verificadas o evidencia reproducible. Indica su alcance.
 - **Hipótesis.** Proposición pendiente de contrastar. Describe el resultado que permitiría aceptarla provisionalmente o refutarla.
 - **Experimental.** Tecnología o técnica en exploración. Indica versión, condiciones de prueba y límites de lo observado.
+
+Consulta el [método de aprendizaje y diseño didáctico](metodo-de-aprendizaje.md) para seleccionar recursos gráficos y niveles de competencia.

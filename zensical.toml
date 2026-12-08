@@ -4,12 +4,19 @@ site_description = "Manual abierto de ingeniería de sistemas de inteligencia ar
 site_url = "https://aisel-knowledge-base.pages.dev/"
 repo_url = "https://github.com/JDOpa/aisel-knowledge-base"
 repo_name = "JDOpa/aisel-knowledge-base"
+extra_css = ["stylesheets/aisel.css"]
+extra_javascript = ["javascripts/aisel.js"]
 
 nav = [
   { "Inicio" = "index.md" },
   { "Itinerario formativo" = "itinerario.md" },
+  { "Método de aprendizaje" = "metodo-de-aprendizaje.md" },
   { "Áreas de conocimiento" = [
-    { "Pensamiento sistémico" = "areas/pensamiento-sistemico/index.md" },
+    { "Pensamiento sistémico" = [
+      { "Introducción" = "areas/pensamiento-sistemico/index.md" },
+      { "Lección 01 · De utilizar IA a diseñar sistemas inteligentes" = "areas/pensamiento-sistemico/leccion-01.md" },
+      { "Evaluar un sistema" = "areas/pensamiento-sistemico/evaluar-un-sistema.md" },
+    ] },
     { "Fundamentos de programación y arquitectura" = "areas/programacion-y-arquitectura/index.md" },
     { "Ingeniería de procesos y automatizaciones" = "areas/procesos-y-automatizaciones/index.md" },
     { "Ingeniería de contexto" = "areas/ingenieria-de-contexto/index.md" },
@@ -58,6 +65,9 @@ toggle.icon = "lucide/moon"
 toggle.name = "Usar la preferencia del sistema"
 
 [project.markdown_extensions]
+admonition = {}
+pymdownx.details = {}
+md_in_html = {}
 toc.permalink = true
 pymdownx.highlight.pygments_lang_class = true
 pymdownx.superfences = {}
