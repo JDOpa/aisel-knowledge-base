@@ -19,10 +19,10 @@ Si `.venv` ya existe, reutilízalo. Abre la dirección que indique Zensical. La 
 
 ## Publicación
 
-GitHub Pages debe usar GitHub Actions como fuente de publicación. El workflow compila y publica los cambios enviados a `main`. También admite una ejecución manual desde esa rama.
+Cloudflare Pages se encargará de compilar y publicar el manual desde la rama `main`. GitHub Actions realizará una validación independiente de la compilación.
 
 - [Repositorio previsto](https://github.com/JDOpa/aisel-knowledge-base)
-- [Dirección configurada para el manual](https://jdopa.github.io/aisel-knowledge-base/)
+- Dirección pública del manual: pendiente de configuración en Cloudflare Pages.
 
 ## Contribución y licencia
 

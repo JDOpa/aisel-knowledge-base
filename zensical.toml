@@ -1,7 +1,6 @@
 [project]
 site_name = "AISEL Knowledge Base"
 site_description = "Manual abierto de ingeniería de sistemas de inteligencia artificial aplicada."
-site_url = "https://jdopa.github.io/aisel-knowledge-base/"
 repo_url = "https://github.com/JDOpa/aisel-knowledge-base"
 repo_name = "JDOpa/aisel-knowledge-base"
 
