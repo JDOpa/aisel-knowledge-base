@@ -22,7 +22,7 @@ Si `.venv` ya existe, reutilízalo. Abre la dirección que indique Zensical. La 
 Cloudflare Pages se encargará de compilar y publicar el manual desde la rama `main`. GitHub Actions realizará una validación independiente de la compilación.
 
 - [Repositorio previsto](https://github.com/JDOpa/aisel-knowledge-base)
-- Dirección pública del manual: pendiente de configuración en Cloudflare Pages.
+- [Manual publicado](https://aisel-knowledge-base.pages.dev/)
 
 ## Contribución y licencia
 
